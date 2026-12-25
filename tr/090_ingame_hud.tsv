@@ -1,0 +1,54 @@
+# 第三阶段：对局内 HUD、提示语、武器名
+1 player still in	还有1名玩家
+players still in	剩余玩家
+next round in 	下回合 
+Combination doesn't yet exist	组合尚不存在
+broken off	折断
+!the inventory closed	背包已关闭
+!you were hit	你被击中
+!you drew or switched	你拔枪或切换
+!you moved	移动
+!a gun left your bag	武器离开背包
+the round ended	回合结束
+it stopped	已停止
+press a number to move it	按数字键移动
+no number was pressed in time	未及时按数字键
+the same number again	再次按同一数字
+its slot emptied	槽位已清空
+!joined the lobby	加入了大厅
+!is back in the lobby	返回了大厅
+left the lobby	离开大厅
+joined the match	加入了对局
+is back in the match	返回了对局
+left the match	离开对局
+ to chat	 聊天
+Press 	按 
+Q and E dive left and right (lean out in cover), C throws crumbs, peck moves to G	Q/E左右俯冲(掩体探身),C撒面包屑,啄食改到G
+E pecks and picks things up, only when something is there	E只啄取面前的东西
+G throws the weapon in your wing	G扔掉翅膀里夹着的武器
+Z holds the binoculars (former puff up key retired into the pigeon actions radial)	Z按住望远镜(原鼓起键并入鸽子动作轮盘)
+X hops like a civilian pigeon (former preen key retired into the pigeon actions radial)	X像平民鸽子一样跳(原理毛键并入鸽子动作轮盘)
+F taps to coo and holds for the pigeon actions radial (moved from H)	F轻按咕咕叫,长按打开鸽子动作轮盘(从H键移来)
+Revolver	左轮
+Sniper	狙击
+Bazooka	火箭
+Shotgun	霰弹
+Grenade	手雷
+Machine gun	机枪
+Dynamite	炸药
+Crowbar	撬棍
+Umbrella	雨伞
+Baguette	法棍
+Briefcase	公文包
+Firecracker	鞭炮
+Double barrel	双管猎枪
+Sniper rifle	狙击步枪
+Marker	标记
+Blowpipe	吹箭
+Mine	雷
+Decoy	诱
+Knife	刀
+Rake	耙
+Leaf blower	吹叶机
+Phone light	手机灯
+Grappling hook	抓钩
